@@ -54,10 +54,9 @@ You can also open `index.html` directly in a browser.
 
 ## Deploy with GitHub Pages
 
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select the `main` branch and the `/ (root)` folder, then save.
-4. After GitHub finishes deploying, the site should be available at [https://patelneel9080.github.io/Portfolio-n1/](https://patelneel9080.github.io/Portfolio-n1/).
+The repository is configured to publish through GitHub Actions. Every push to `main` runs `.github/workflows/static.yml` to deploy the static site.
+
+To enable or check the publishing source, open **Settings → Pages** and select **GitHub Actions** under **Build and deployment**. After the workflow finishes, the site is available at [https://patelneel9080.github.io/Portfolio-n1/](https://patelneel9080.github.io/Portfolio-n1/).
 
 ## Repository structure
 
@@ -69,6 +68,9 @@ You can also open `index.html` directly in a browser.
 │   └── styles.css
 ├── js/
 │   └── app.js
+├── .github/
+│   └── workflows/
+│       └── static.yml
 ├── index.html
 └── README.md
 ```
